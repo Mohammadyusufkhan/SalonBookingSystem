@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "hair salon\\hair salon.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "haireuiiii\\haireuiiii.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
